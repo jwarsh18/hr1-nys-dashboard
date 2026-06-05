@@ -1,0 +1,54 @@
+{
+  "mco": {
+    "citation": "IFR — MCO partnership and limitations",
+    "excerpt": "States may partner with managed care plans, navigators, and other entities to help beneficiaries understand community engagement requirements and what information they must provide. States shall not require MCOs to verify compliance with community engagement requirements or delegate compliance verification responsibilities to MCOs."
+  },
+  "reporting": {
+    "citation": "IFR — State reporting requirements",
+    "excerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR."
+  },
+  "verification": {
+    "citation": "IFR — Verification of qualifying activities and exemptions",
+    "excerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination."
+  },
+  "appeals": {
+    "citation": "IFR — Appeals and beneficiary rights",
+    "excerpt": "States must inform individuals of their appeal rights when eligibility is denied or terminated due to failure to meet community engagement requirements. States must follow existing Medicaid fair hearing procedures and provide adequate notice prior to adverse action."
+  },
+  "outreach": {
+    "citation": "IFR — Outreach to affected populations",
+    "excerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date."
+  },
+  "implementation": {
+    "citation": "IFR — Implementation timing",
+    "excerpt": "States are required to implement the community engagement requirement no later than January 1, 2027. States may request a good-faith effort exemption subject to CMS approval and statutory limitations."
+  },
+  "medical_frailty": {
+    "citation": "IFR — Medical frailty exception",
+    "excerpt": "Individuals who meet criteria for medical frailty as defined in the IFR may be deemed compliant or excluded from community engagement requirements. States must specify criteria consistent with IFR definitions and establish verification procedures."
+  },
+  "hardship": {
+    "citation": "IFR — Hardship exemptions",
+    "excerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type."
+  },
+  "qualifying_activities": {
+    "citation": "IFR — Qualifying community engagement activities",
+    "excerpt": "Qualifying activities include employment, education, job training, and volunteer service meeting the minimum hour threshold. States must specify how hours are calculated and verified for self-employed individuals, students, and caregivers."
+  },
+  "noncompliance": {
+    "citation": "IFR — Noncompliance procedures",
+    "excerpt": "When states determine an individual is noncompliant, they must follow specified notice periods, provide opportunity to cure, and apply sanctions consistent with the IFR before terminating eligibility."
+  },
+  "redetermination": {
+    "citation": "IFR / Statute — Redetermination and review period",
+    "excerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency."
+  },
+  "general": {
+    "citation": "IFR — General requirements",
+    "excerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting."
+  },
+  "pending": {
+    "citation": "IFR — Area requiring further CMS guidance",
+    "excerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach."
+  }
+}

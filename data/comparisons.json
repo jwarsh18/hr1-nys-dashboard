@@ -1,0 +1,1314 @@
+{
+  "comparisons": [
+    {
+      "id": "AP 010",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Implementation timing",
+      "cmsExcerpt": "States are required to implement the community engagement requirement no later than January 1, 2027. States may request a good-faith effort exemption subject to CMS approval and statutory limitations.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "implementation",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 050",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 051",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 052",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 053",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 009",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 013",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 014",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 016",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Implementation timing",
+      "cmsExcerpt": "States are required to implement the community engagement requirement no later than January 1, 2027. States may request a good-faith effort exemption subject to CMS approval and statutory limitations.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "implementation",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 020",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — MCO partnership and limitations",
+      "cmsExcerpt": "States may partner with managed care plans, navigators, and other entities to help beneficiaries understand community engagement requirements and what information they must provide. States shall not require MCOs to verify compliance with community engagement requirements or delegate compliance verification responsibilities to MCOs.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "mco",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 021",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 022",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Appeals and beneficiary rights",
+      "cmsExcerpt": "States must inform individuals of their appeal rights when eligibility is denied or terminated due to failure to meet community engagement requirements. States must follow existing Medicaid fair hearing procedures and provide adequate notice prior to adverse action.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "appeals",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 023",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — MCO partnership and limitations",
+      "cmsExcerpt": "States may partner with managed care plans, navigators, and other entities to help beneficiaries understand community engagement requirements and what information they must provide. States shall not require MCOs to verify compliance with community engagement requirements or delegate compliance verification responsibilities to MCOs.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "mco",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 008",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — MCO partnership and limitations",
+      "cmsExcerpt": "States may partner with managed care plans, navigators, and other entities to help beneficiaries understand community engagement requirements and what information they must provide. States shall not require MCOs to verify compliance with community engagement requirements or delegate compliance verification responsibilities to MCOs.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "mco",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 012",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 015",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 007",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Medical frailty exception",
+      "cmsExcerpt": "Individuals who meet criteria for medical frailty as defined in the IFR may be deemed compliant or excluded from community engagement requirements. States must specify criteria consistent with IFR definitions and establish verification procedures.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "medical_frailty",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 025",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 047",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 048",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Outreach to affected populations",
+      "cmsExcerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "outreach",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 049",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 035",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 036",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 038",
+      "alignment": "consistent",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 039",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 040",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 011",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 012",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Qualifying community engagement activities",
+      "cmsExcerpt": "Qualifying activities include employment, education, job training, and volunteer service meeting the minimum hour threshold. States must specify how hours are calculated and verified for self-employed individuals, students, and caregivers.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "qualifying_activities",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 013",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 016",
+      "alignment": "inconsistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "IFR requires implementation no later than January 1, 2027 absent approved exemption.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 018",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Qualifying community engagement activities",
+      "cmsExcerpt": "Qualifying activities include employment, education, job training, and volunteer service meeting the minimum hour threshold. States must specify how hours are calculated and verified for self-employed individuals, students, and caregivers.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "qualifying_activities",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 027",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 031",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 037",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 043",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 045",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Medical frailty exception",
+      "cmsExcerpt": "Individuals who meet criteria for medical frailty as defined in the IFR may be deemed compliant or excluded from community engagement requirements. States must specify criteria consistent with IFR definitions and establish verification procedures.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "medical_frailty",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 046",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 053",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 054",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 055",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 056",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CIE 001",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 032",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 044",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CIE 003",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 033",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 034",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 014",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CIE 002",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 017",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 001",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 011",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 024",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 010",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "VEI 001",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 001",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 008",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Medical frailty exception",
+      "cmsExcerpt": "Individuals who meet criteria for medical frailty as defined in the IFR may be deemed compliant or excluded from community engagement requirements. States must specify criteria consistent with IFR definitions and establish verification procedures.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "medical_frailty",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 009",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 014",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 015",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Outreach to affected populations",
+      "cmsExcerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "outreach",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 019",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 026",
+      "alignment": "inconsistent",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "IFR requires implementation no later than January 1, 2027 absent approved exemption.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 004",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Implementation timing",
+      "cmsExcerpt": "States are required to implement the community engagement requirement no later than January 1, 2027. States may request a good-faith effort exemption subject to CMS approval and statutory limitations.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "implementation",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 005",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 003",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 002",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 002",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 028",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 030",
+      "alignment": "inconsistent",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "IFR requires implementation no later than January 1, 2027 absent approved exemption.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 006",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 029",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 003",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 004",
+      "alignment": "consistent",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 005",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 007",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Outreach to affected populations",
+      "cmsExcerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "outreach",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "VEI 002",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "VEI 003",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 006",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 002",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 004",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 017",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Outreach to affected populations",
+      "cmsExcerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "outreach",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 018",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 019",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 020",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "AP 021",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 005",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 006",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR / Statute — Redetermination and review period",
+      "cmsExcerpt": "States must verify community engagement for at least one month within the eligibility review period. States may require verification for additional months within the review period but must meet statutory minimum requirements for redetermination frequency.",
+      "rationale": "Decision marked complete but requires manual review against IFR to confirm alignment. No automated conflict detected from available tracker fields.",
+      "topic": "redetermination",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 057",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — MCO partnership and limitations",
+      "cmsExcerpt": "States may partner with managed care plans, navigators, and other entities to help beneficiaries understand community engagement requirements and what information they must provide. States shall not require MCOs to verify compliance with community engagement requirements or delegate compliance verification responsibilities to MCOs.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "mco",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "REA 007",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER XXX",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Outreach to affected populations",
+      "cmsExcerpt": "States must conduct outreach to inform affected beneficiaries of community engagement requirements, qualifying activities, available exceptions and exclusions, and how to demonstrate compliance before the January 1, 2027 implementation date.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "outreach",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 060",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 061",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 062",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 063",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 064",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 065",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Medical frailty exception",
+      "cmsExcerpt": "Individuals who meet criteria for medical frailty as defined in the IFR may be deemed compliant or excluded from community engagement requirements. States must specify criteria consistent with IFR definitions and establish verification procedures.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "medical_frailty",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 066",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 067",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 068",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 069",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 070",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Insufficient information to determine alignment. Review client decision details against IFR.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 071",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 072",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 073",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 074",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 075",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 076",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 077",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 078",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 079",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 080",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 081",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 082",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Verification of qualifying activities and exemptions",
+      "cmsExcerpt": "States must utilize available data sources to verify qualifying activities and exemptions where possible. Where electronic data are not available, states must request documentation. Where documentation cannot reasonably be obtained, states may accept auditable self-declaration under penalty of perjury. States must verify community engagement compliance for at least one month within the review period preceding redetermination.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "verification",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 083",
+      "alignment": "needs_clarification",
+      "cmsCitation": "IFR — State reporting requirements",
+      "cmsExcerpt": "States must establish reporting to CMS on community engagement participation, exemptions granted, and sanctions applied. Reports must include data fields specified by CMS and be submitted according to the schedule established in the IFR.",
+      "rationale": "Client decision is not yet finalized. Alignment cannot be confirmed until the state completes its decision and compares against IFR requirements.",
+      "topic": "reporting",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 084",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — General requirements",
+      "cmsExcerpt": "This interim final rule interprets and implements the community engagement requirement under section 1902(xx) of the Social Security Act, specifying requirements for affected populations, qualifying activities, exceptions, exclusions, verification, outreach, noncompliance procedures, and state reporting.",
+      "rationale": "Completed community engagement decision; review recommended against specific IFR provisions but no obvious conflict identified from tracker content.",
+      "topic": "general",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CER 085",
+      "alignment": "consistent",
+      "cmsCitation": "IFR — Hardship exemptions",
+      "cmsExcerpt": "The IFR specifies criteria for short-term and long-term hardship exemptions from community engagement requirements. States may define additional hardship categories within statutory flexibility but must document verification standards for each exemption type.",
+      "rationale": "Client decision appears aligned with IFR requirements based on documented rationale and approach described in the tracker.",
+      "topic": "hardship",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 001",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 002",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 003",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 004",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 005",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 006",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 007",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 008",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 009",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 010",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 011",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 012",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 013",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS 014",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    },
+    {
+      "id": "CMS015",
+      "alignment": "pending_guidance",
+      "cmsCitation": "IFR — Area requiring further CMS guidance",
+      "cmsExcerpt": "The IFR addresses this topic at a high level but does not provide sufficient operational detail for state implementation. Additional CMS guidance, technical assistance, or rulemaking may be needed before the state can finalize its approach.",
+      "rationale": "Decision is explicitly on hold pending additional CMS guidance on this topic. The IFR does not yet provide sufficient operational detail for final state action.",
+      "topic": "pending",
+      "ifrUrl": "https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals",
+      "ifrTitle": "Medicaid Program; Community Engagement Requirement for Certain Individuals (IFR, Jun 3, 2026)"
+    }
+  ]
+}

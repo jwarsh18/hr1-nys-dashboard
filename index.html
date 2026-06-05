@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR1 Compliance Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1>HR1 Compliance Dashboard</h1>
+        <p class="subtitle">Client: <span id="client-name">NYS Medicaid</span> · Tracker as of <span id="tracker-date">5/1/2026</span></p>
+      </div>
+      <div class="topbar-right">
+        <a id="ifr-link" href="#" target="_blank" rel="noopener" class="btn btn-outline">CMS IFR · Jun 3, 2026</a>
+        <button type="button" class="btn btn-primary" id="export-btn">Export CSV</button>
+      </div>
+    </header>
+
+    <section class="deadline-banner">
+      <span class="deadline-label">Days to statutory deadline (Jan 1, 2027):</span>
+      <span class="deadline-value" id="days-remaining">—</span>
+    </section>
+
+    <section class="kpi-row" id="kpi-row">
+      <div class="kpi-card kpi-consistent" data-filter="consistent">
+        <div class="kpi-count" id="count-consistent">0</div>
+        <div class="kpi-label">Consistent</div>
+      </div>
+      <div class="kpi-card kpi-inconsistent" data-filter="inconsistent">
+        <div class="kpi-count" id="count-inconsistent">0</div>
+        <div class="kpi-label">Inconsistent</div>
+      </div>
+      <div class="kpi-card kpi-clarify" data-filter="needs_clarification">
+        <div class="kpi-count" id="count-clarify">0</div>
+        <div class="kpi-label">Needs Clarification</div>
+      </div>
+      <div class="kpi-card kpi-pending" data-filter="pending_guidance">
+        <div class="kpi-count" id="count-pending">0</div>
+        <div class="kpi-label">Pending CMS Guidance</div>
+      </div>
+    </section>
+
+    <section class="filters">
+      <label>
+        Provision
+        <select id="filter-provision"><option value="">All provisions</option></select>
+      </label>
+      <label>
+        Category
+        <select id="filter-category"><option value="">All categories</option></select>
+      </label>
+      <label>
+        Alignment
+        <select id="filter-alignment">
+          <option value="">All alignments</option>
+          <option value="consistent">Consistent</option>
+          <option value="inconsistent">Inconsistent</option>
+          <option value="needs_clarification">Needs Clarification</option>
+          <option value="pending_guidance">Pending CMS Guidance</option>
+        </select>
+      </label>
+      <label>
+        Decision status
+        <select id="filter-status"><option value="">All statuses</option></select>
+      </label>
+      <label class="search-label">
+        Search
+        <input type="search" id="filter-search" placeholder="ID, description, decision details..." />
+      </label>
+      <button type="button" class="btn btn-text" id="clear-filters">Clear filters</button>
+    </section>
+
+    <main class="main-layout">
+      <div class="table-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th data-sort="id">ID <span class="sort-icon"></span></th>
+              <th data-sort="provision">Provision <span class="sort-icon"></span></th>
+              <th>Decision</th>
+              <th data-sort="decisionStatus">Status <span class="sort-icon"></span></th>
+              <th data-sort="alignment">Alignment <span class="sort-icon"></span></th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+        <p class="table-footer" id="table-footer">Showing 0 of 0 decisions</p>
+      </div>
+
+      <aside class="detail-panel hidden" id="detail-panel" aria-hidden="true">
+        <button type="button" class="close-panel" id="close-panel" aria-label="Close panel">&times;</button>
+        <div class="detail-content" id="detail-content"></div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="overlay hidden" id="overlay"></div>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

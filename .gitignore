@@ -1,0 +1,6 @@
+deploy-token.txt
+site-url.txt
+__pycache__/
+*.pyc
+*.pyo
+.env
